@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "description": "Desktop OS integration for DeepSeek Harness: global hotkey, native notifications, screenshot capture, clipboard watch.",
   "type": "module",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "main": "lib/index.js",
   "types": "lib/index.d.ts",
   "exports": {
