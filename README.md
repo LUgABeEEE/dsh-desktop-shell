@@ -1,6 +1,7 @@
 # dsh-desktop-shell
 
 [![CI](https://github.com/LUgABeEEE/dsh-desktop-shell/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/LUgABeEEE/dsh-desktop-shell/actions/workflows/ci.yml)
+[![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
 
 DeepSeek Harness 桌面端 OS 集成插件包（Cordis bundle）。
 
